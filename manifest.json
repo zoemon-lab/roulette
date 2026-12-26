@@ -1,0 +1,27 @@
+{
+  "name": "ルーレット｜なんでも決めるルーレット",
+  "short_name": "ルーレット",
+  "description": "中身を自由に入れられるルーレット。名簿・問題・話題などリストをいくつも保存でき、当たったものを外していく・重みをつける・番号の範囲で回す、もできます。大きく映して、音つきで回ります。",
+  "id": "/roulette/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#e11d48",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
